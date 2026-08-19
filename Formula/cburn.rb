@@ -9,7 +9,7 @@ class Cburn < Formula
   desc "Local speedometer for Claude Code token spend"
   homepage "https://github.com/cloudo/cburn"
   url "https://github.com/cloudo/cburn/releases/download/v0.1.0/cburn-0.1.0.tar.gz"
-  sha256 "0000000000000000000000000000000000000000000000000000000000000000"
+  sha256 "f5a019c34146a9a84f601f134e494000ad552cde0aca9bd5523af64b62204dee"
   license "MIT"
 
   # The paths, the keychain and the tray are written for macOS and for nothing else.
